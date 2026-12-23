@@ -47,7 +47,7 @@ Cybersecurity | SOC Analyst | Network Engineering | IT Infrastructure
 ## 📫 Connect With Me
 
 - GitHub: [muzzu2003](https://github.com/muzzu2003)
-- LinkedIn: Add your LinkedIn URL here.
+- LinkedIn: www.linkedin.com/in/mohd-kazmi2003 
 
 ---
 
